@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: order-agent
+
+langchain4j:
+  open-ai:
+    chat-model:
+      api-key: ${OPENAI_API_KEY}
+      model-name: gpt-4o-mini
+      temperature: 0.0
+      # Handy on stage: shows the tool calls the model makes in the console
+      log-requests: true
+      log-responses: true
+
+logging:
+  level:
+    dev.langchain4j: DEBUG
